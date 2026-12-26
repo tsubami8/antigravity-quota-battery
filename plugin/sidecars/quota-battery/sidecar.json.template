@@ -1,0 +1,7 @@
+{
+  "display_name": "额度电池悬浮组件",
+  "description": "跟随 Antigravity 窗口显示 5h 与周额度横置电池，随 Antigravity 自动启停。",
+  "command": "{{EXE_PATH}}",
+  "args": ["--sidecar"],
+  "restart_policy": "on-failure"
+}

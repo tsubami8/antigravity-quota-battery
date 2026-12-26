@@ -1,0 +1,11 @@
+bin/
+obj/
+dist/
+.vs/
+*.user
+*.suo
+*.log
+_*.txt
+_*.json
+启动额度电池.cmd
+同步到插件目录.cmd

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Pill container -->
+  <rect x="10" y="36" width="108" height="56" rx="28" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="3"/>
+  <!-- Left battery (5h) -->
+  <rect x="22" y="53" width="32" height="22" rx="5" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.6"/>
+  <rect x="26" y="57" width="21" height="14" rx="2.5" fill="#34A853"/>
+  <rect x="55.5" y="59" width="3.5" height="10" rx="1.6" fill="#6B7280"/>
+  <!-- Divider -->
+  <line x1="64" y1="50" x2="64" y2="78" stroke="#E5E7EB" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Right battery (weekly) -->
+  <rect x="70" y="53" width="32" height="22" rx="5" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.6"/>
+  <rect x="74" y="57" width="24" height="14" rx="2.5" fill="#34A853"/>
+  <rect x="103.5" y="59" width="3.5" height="10" rx="1.6" fill="#6B7280"/>
+</svg>
